@@ -1,4 +1,4 @@
-# FolderSync
+# Folder Sync CLI
 
 A C# console application that performs one-way folder synchronization.
 
